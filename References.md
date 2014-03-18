@@ -1,5 +1,7 @@
 The biggest struggle with this project so far has been finding the gems of useful information in the large quantities of documentation out there, so I'm pasting a list of things that turned out to be useful here.
 
-[Poentially useful device tree configuration example for Bacon Cape](http://elinux.org/CircuitCo:Bacon_Cape#Test_Files)
+[<s>Poentially</s> useful device tree configuration example for Bacon Cape](http://elinux.org/CircuitCo:Bacon_Cape#Test_Files)
+Yes! The RGB LED example turned out to be the only way to set PWM period correctly with two outputs enabled.  The interface that is enabled and accessible through /sys/class/pwm doesn't initialize the pwm period to a stupid default value.  It still can only be set once, but that's one more chance than pwm_test gives you.
 
-[Might need to look at this to get ehrpwm on kernels <3.8](http://e2e.ti.com/support/embedded/linux/f/354/p/286759/1066306.aspx#1066306)
+<s>[Might need to look at this to get ehrpwm on kernels <3.8](http://e2e.ti.com/support/embedded/linux/f/354/p/286759/1066306.aspx#1066306)</s> 
+Nope.  Ain't gonna try to run <3.8 on a beaglebone black
