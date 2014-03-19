@@ -5,3 +5,7 @@ Yes! The RGB LED example turned out to be the only way to set PWM period correct
 
 <s>[Might need to look at this to get ehrpwm on kernels <3.8](http://e2e.ti.com/support/embedded/linux/f/354/p/286759/1066306.aspx#1066306)</s> 
 Nope.  Ain't gonna try to run <3.8 on a beaglebone black
+
+[United States Patent US6836414](http://www.freepatentsonline.com/6836414.pdf) 
+I've been struggling to generate the waveforms in Fig. 2a, but if Fig. 2b works too, i should just use that because i can easily do that through /sys/class/pwm
+
