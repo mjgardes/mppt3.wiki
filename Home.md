@@ -18,6 +18,12 @@ Right now I'm just utilizing the Bone's PRUs to generate the switching waveforms
 
 One of the IV sensors is working fine now, which is exciting, but the signals are apparently not getting through the optocouplers to the sensor on the input stage.  I'm going to check the levels on the power input side to see if i need to adjust the pull-ups.  Deadline is fast approaching, so I should get this prototype going pretty soon and put an order in for good boards.  
 
-...If i can't get the sensor working on the input side, I could do the current/duty sweeps on the output current and pretend.  I might do that just to meet my July deadline.  It should give me a good enough approximation of MPPT.  
+<s>...If i can't get the sensor working on the input side, I could do the current/duty sweeps on the output current and pretend.  I might do that just to meet my July deadline.  It should give me a good enough approximation of MPPT.</s>
+
+For now, I'm shorting the two grounds together and bypassing i2c bus isolation.  Still keeping the FETs isolated though because the gate drivers are working well.
+
+The waveforms across Q1 and Q2 look like what i would expect from a flyback transformer.  It turns out that the peak voltage here may be several times the input voltage, so my FETs may not be able to tolerate the spikes in normal operation.  
+
+The only way i can think to proceed from here is to start mapping out the frequency/duty/Vin space and measure the output.  Yay, fun hours in the electronics lab this weekend.
 
 [Information I have found to be helpful](https://github.com/mjgardes/mppt3/wiki/References-and-Notes)
