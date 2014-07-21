@@ -24,6 +24,8 @@ For now, I'm shorting the two grounds together and bypassing i2c bus isolation. 
 
 The waveforms across Q1 and Q2 look like what i would expect from a flyback transformer.  It turns out that the peak voltage here may be several times the input voltage, so my FETs may not be able to tolerate the spikes in normal operation.  
 
-The only way i can think to proceed from here is to start mapping out the frequency/duty/Vin space and measure the output.  Yay, fun hours in the electronics lab this weekend.
+<s>The only way i can think to proceed from here is to start mapping out the frequency/duty/Vin space and measure the output.  Yay, fun hours in the electronics lab this weekend.</s>
+
+Well, two dead beaglebones after that adventure.  Time to buy some more and maybe start looking into cheaper dev boards.  Stellaris?  Tiva?
 
 [Information I have found to be helpful](https://github.com/mjgardes/mppt3/wiki/References-and-Notes)
