@@ -16,16 +16,8 @@ A Beaglebone Black was selected for the controller for convenience and cheapness
 
 Right now I'm just utilizing the Bone's PRUs to generate the switching waveforms because the stock debian Linux kernel doesn't give me enough control over the PWM generation subsystems (though they'd be ideal for this task (hmm, maybe try one of those new RT kernels that are coming out?)).
 
-One of the IV sensors is working fine now, which is exciting, but the signals are apparently not getting through the optocouplers to the sensor on the input stage.  I'm going to check the levels on the power input side to see if i need to adjust the pull-ups.  Deadline is fast approaching, so I should get this prototype going pretty soon and put an order in for good boards.  
+Thanks to Kevin, https://kevinsprojects.wordpress.com/2015/01/12/analysis-of-a-weinberg-converter-for-solar-panel-maximum-peak-power-tracking/ there is now a way to deal with the flyback voltage spikes that kill FETs.  We also have working simulations in LTspice.  
 
-<s>...If i can't get the sensor working on the input side, I could do the current/duty sweeps on the output current and pretend.  I might do that just to meet my July deadline.  It should give me a good enough approximation of MPPT.</s>
-
-For now, I'm shorting the two grounds together and bypassing i2c bus isolation.  Still keeping the FETs isolated though because the gate drivers are working well.
-
-The waveforms across Q1 and Q2 look like what i would expect from a flyback transformer.  It turns out that the peak voltage here may be several times the input voltage, so my FETs may not be able to tolerate the spikes in normal operation.  
-
-<s>The only way i can think to proceed from here is to start mapping out the frequency/duty/Vin space and measure the output.  Yay, fun hours in the electronics lab this weekend.</s>
-
-Well, two dead beaglebones after that adventure.  Time to buy some more and maybe start looking into cheaper dev boards.  Stellaris?  Tiva?
-
+What I'm wondering now is why the flyback transformer doesn't seem to be doing anything...
+![Why zero current through flyback circuit?](https://lh6.googleusercontent.com/-uykwl7bX2Ik/VLUqEZC6zaI/AAAAAAAAH18/uh9OnQxB69E/w990-h679-no/flyback.png)
 [Information I have found to be helpful](https://github.com/mjgardes/mppt3/wiki/References-and-Notes)
