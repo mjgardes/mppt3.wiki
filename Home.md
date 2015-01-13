@@ -20,4 +20,7 @@ Thanks to Kevin, https://kevinsprojects.wordpress.com/2015/01/12/analysis-of-a-w
 
 What I'm wondering now is why the flyback transformer doesn't seem to be doing anything...
 ![Why zero current through flyback circuit?](https://lh6.googleusercontent.com/-uykwl7bX2Ik/VLUqEZC6zaI/AAAAAAAAH18/uh9OnQxB69E/w990-h679-no/flyback.png)
+
+Turns out that the added coupling caps prevent the the D1 circuit from turning on.  Hmm.  But the rest of the circuit works, and it's a lot simpler, so maybe i can live without the flyback. 
+
 [Information I have found to be helpful](https://github.com/mjgardes/mppt3/wiki/References-and-Notes)
