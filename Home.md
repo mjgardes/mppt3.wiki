@@ -23,4 +23,6 @@ What I'm wondering now is why the flyback transformer doesn't seem to be doing a
 
 Turns out that the added coupling caps prevent the the D1 circuit from turning on.  Hmm.  But the rest of the circuit works, and it's a lot simpler, so maybe i can live without the flyback. 
 
+So now this circuit is less of a Weinberg topology and more of a two-phase SEPIC.  I've hacked some caps onto my last prototype board and it seems to be working.  I'm having some glitches with the I2C bus but it might be okay.  
+
 [Information I have found to be helpful](https://github.com/mjgardes/mppt3/wiki/References-and-Notes)
