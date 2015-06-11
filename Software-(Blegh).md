@@ -24,3 +24,5 @@ Now editing the ehrpwm module to set up the correct waveform.
 Oh shit, the beaglebone devs have baked tiehrpwh into the kernel!
 
 I guess we're rebuilding the whole thing from source now.  
+
+the actual kernel source: https://github.com/RobertCNelson/linux-stable-rcn-ee/commits/3.14.43-ti-r67
